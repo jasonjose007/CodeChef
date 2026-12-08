@@ -5,18 +5,17 @@
 
 import sys
 
-def solve():
-    # Read the single integer credit score
-    line = sys.stdin.readline()
-    if not line:
-        return
-    X = int(line.strip())
-    
-    # Problem: Credit score - Check if credit score is 750 or more
-    if X >= 750:
-        print("YES")
-    else:
-        print("NO")
 
-if __name__ == '__main__':
-    solve()
+def main():
+    input = sys.stdin.readline
+    line = input().strip()
+    if line:
+        X = int(line)
+        if X >= 750:
+            print("YES")
+        else:
+            print("NO")
+
+
+if __name__ == "__main__":
+    main()
