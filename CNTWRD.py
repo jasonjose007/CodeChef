@@ -4,24 +4,18 @@
 # Topics: Mathematics
 
 import sys
+input = sys.stdin.readline
 
-
-def main():
-    input_data = sys.stdin.read().split()
-    if not input_data:
+def solve():
+    t_str = input().strip()
+    if not t_str:
         return
-
-    t = int(input_data[0])
+    t = int(t_str)
     out = []
-    idx = 1
     for _ in range(t):
-        n = int(input_data[idx])
-        m = int(input_data[idx + 1])
+        n, m = map(int, input().split())
         out.append(str(n * m))
-        idx += 2
+    sys.stdout.write('\n'.join(out) + '\n')
 
-    print("\n".join(out))
-
-
-if __name__ == "__main__":
-    main()
+if __name__ == '__main__':
+    solve()
