@@ -39,6 +39,6 @@ All solutions in **Python3** (stdin/stdout style).
 ### CodeChef
 | Difficulty | Solved |
 |------------|--------|
-| 🟢 Easy | 246 |
+| 🟢 Easy | 247 |
 | 🟡 Medium | 9 |
-| **Total** | **255** |
+| **Total** | **256** |
