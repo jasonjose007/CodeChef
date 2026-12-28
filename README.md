@@ -40,5 +40,5 @@ All solutions in **Python3** (stdin/stdout style).
 | Difficulty | Solved |
 |------------|--------|
 | 🟢 Easy | 258 |
-| 🟡 Medium | 10 |
-| **Total** | **268** |
+| 🟡 Medium | 11 |
+| **Total** | **269** |
